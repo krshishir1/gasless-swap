@@ -1,0 +1,5 @@
+{
+  "name": "Gasless Swap Boilerplate",
+  "description": "A modern React boilerplate for gasless token swaps using Wagmi, Viem, RainbowKit, and Zustand. Features a sleek UI with EIP-712 signature simulation for intent-based architecture.",
+  "requestFramePermissions": []
+}
